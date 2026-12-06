@@ -22,10 +22,6 @@ Connect with Me
   </a>
 </p>
 
-\<p align="center">
-&#x20; \<sub>Always learning. Always building.\</sub>
-\</p>
-
 ---
 
 ###
