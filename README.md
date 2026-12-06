@@ -1,23 +1,32 @@
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-Computer science student here. Interested in software development, technology, and building things that solve problems.
-"Be alone, that is the secret of invention; be alone, that is when ideas are born."
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=mohamedaminehmm&theme=nightowl&hide_border=true" alt="GitHub Streak" />
-</p>
-<p align="center">   <img src="https://skillicons.dev/icons?i=python,java,js,ts,react,nextjs,nodejs,express,html,css,tailwind,postgres,mysql,mongodb,redis,docker,git,linux,vscode" /> </p>
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohamed-amine-hammemi-393464308/">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="40" />
-  </a>
-  <a href="mailto:[hammemimohamedamine4@gmail.com](mailto:hammemimohamedamine4@gmail.com)">
-    <img src="https://skillicons.dev/icons?i=gmail" width="40" />
-  </a>
-</p>
+# Hey, I'm Mohamed Amine 👋
 
-<p align="center">
-  <sub>Always learning. Always building.</sub>
-</p>
-```
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+### About Me
+
+Computer science student here. Interested in software development, technology, and building things that solve problems.
+
+> "Be alone, that is the secret of invention; be alone, that is when ideas are born."
+
+### Connect with Me
+
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/mohamed-amine-hammemi-393464308/](https://www.linkedin.com/in/mohamed-amine-hammemi-393464308/)">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:hammemimohamedamine4\@gmail.com">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" width="40" />
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<sub>Always learning. Always building.\</sub>
+\</p>
+
+---
+
+###
+
+```text
 .....................................................=*%%*%:*%:.....................................
 .....................................:.............=%%+%@=:%=.......................................
 .....................................*...........:%%%.#%:=%.........................................
